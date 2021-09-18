@@ -9,9 +9,13 @@
 
 ## コミュニティ
 AnimeLoot 公式Discord（招待コードは期限切れ）
+[snapshot](https://snapshot.org/#/animeloot.eth)
 
 ### サブコミュニティ
 第一制作部
+
+## 派生作品
+[一覧](Derivative)
 
 ## コントラクト
 - AnimeLoot  
