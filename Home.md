@@ -17,6 +17,12 @@ AnimeLoot 公式Discord（招待コードは期限切れ）
 ## 派生作品
 [一覧](Derivative)
 
+## 詳細
+[1 to 2000](Anime-Loot-Details-1-to-2000)  
+[2001 to 4000](Anime-Loot-Details-2001-to-4000)
+[4001 to 6000](Anime-Loot-Details-4001-to-6000)
+[6001 to 8000](Anime-Loot-Details-6001-to-8000)
+
 ## コントラクト
 - AnimeLoot  
 https://etherscan.io/address/0x3D666422fFD721E3999395C2A25dC880D785a72a
