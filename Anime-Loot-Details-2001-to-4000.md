@@ -1,6 +1,5 @@
 |番号|種族|性別|出身|性格|
 ----|----|----|----|----
-| 2000 | Human | Unknown | Low Class | Optimistic |
 | 2001 | Angel | Unknown | Low Class | Unknown |
 | 2002 | Unknown | Male | Middle Class | Unknown |
 | 2003 | Merfolk | Hermaphrodite | Middle Class | Unknown |
