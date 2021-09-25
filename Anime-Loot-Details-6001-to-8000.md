@@ -1777,3 +1777,227 @@
 | 7775 | Dragonewt | Female | Unknown | Confident |
 | 7776 | Dwarf | Hermaphrodite | High Class | Rough |
 | 7777 | Dragonewt | Hermaphrodite | High Class | Confident |
+----|----|----|----|----
+| 7778 | Angel | Hermaphrodite | High Class | Cool |
+| 7779 | Angel | Female | Middle Class | Passionate |
+| 7780 | Monster | Male | Unknown | Rough |
+| 7781 | Angel | Unknown | Middle Class | Cool |
+| 7782 | Demon | Unknown | Middle Class | Optimistic |
+| 7783 | Elf | Hermaphrodite | Unknown | Gentle |
+| 7784 | Therianthrope | Unknown | Middle Class | Frivolous |
+| 7785 | Therianthrope | Hermaphrodite | Unknown | Frivolous |
+| 7786 | Demon | Hermaphrodite | Middle Class | Frivolous |
+| 7787 | Dragonewt | Unknown | Middle Class | Pessimistic |
+| 7788 | Merfolk | Unknown | Middle Class | Confident |
+| 7789 | Angel | Female | Unknown | Cool |
+| 7790 | Dragonewt | Male | Middle Class | Gentle |
+| 7791 | Dwarf | Unknown | Unknown | Rough |
+| 7792 | Vampire | Male | Unknown | Optimistic |
+| 7793 | Demon | Hermaphrodite | High Class | Cool |
+| 7794 | Dragonewt | Hermaphrodite | Middle Class | Gentle |
+| 7795 | Dragonewt | Female | High Class | Frivolous |
+| 7796 | Human | Male | High Class | Pessimistic |
+| 7797 | Dragonewt | Hermaphrodite | Unknown | Gentle |
+| 7798 | Dragonewt | Female | High Class | Serious |
+| 7799 | Unknown | Male | Unknown | Passionate |
+| 7800 | Elf | Female | High Class | Rough |
+| 7801 | Angel | Male | Middle Class | Confident |
+| 7802 | Monster | Hermaphrodite | Low Class | Serious |
+| 7803 | Unknown | Female | Low Class | Passionate |
+| 7804 | Unknown | Female | Low Class | Passionate |
+| 7805 | Vampire | Female | High Class | Rough |
+| 7806 | Dragonewt | Female | High Class | Passionate |
+| 7807 | Unknown | Male | High Class | Pessimistic |
+| 7808 | Vampire | Hermaphrodite | Unknown | Passionate |
+| 7809 | Monster | Unknown | Low Class | Pessimistic |
+| 7810 | Merfolk | Hermaphrodite | Unknown | Rough |
+| 7811 | Elf | Male | Unknown | Diffident |
+| 7812 | Human | Unknown | High Class | Rough |
+| 7813 | Demon | Hermaphrodite | Middle Class | Confident |
+| 7814 | Dragonewt | Unknown | Low Class | Cool |
+| 7815 | Merfolk | Unknown | Unknown | Gentle |
+| 7816 | Dwarf | Unknown | High Class | Frivolous |
+| 7817 | Human | Hermaphrodite | Middle Class | Diffident |
+| 7818 | Merfolk | Male | Low Class | Passionate |
+| 7819 | Dwarf | Hermaphrodite | High Class | Diffident |
+| 7820 | Vampire | Female | Middle Class | Passionate |
+| 7821 | Angel | Male | Middle Class | Unknown |
+| 7822 | Dwarf | Hermaphrodite | Unknown | Gentle |
+| 7823 | Vampire | Female | High Class | Unknown |
+| 7824 | Demon | Hermaphrodite | Low Class | Gentle |
+| 7825 | Demon | Unknown | High Class | Serious |
+| 7826 | Human | Hermaphrodite | Unknown | Pessimistic |
+| 7827 | Dragonewt | Hermaphrodite | Middle Class | Optimistic |
+| 7828 | Dragonewt | Male | High Class | Frivolous |
+| 7829 | Angel | Male | Unknown | Gentle |
+| 7830 | Demon | Female | High Class | Frivolous |
+| 7831 | Angel | Male | Low Class | Pessimistic |
+| 7832 | Monster | Hermaphrodite | Middle Class | Diffident |
+| 7833 | Monster | Male | Unknown | Serious |
+| 7834 | Unknown | Unknown | Unknown | Serious |
+| 7835 | Merfolk | Female | High Class | Rough |
+| 7836 | Demon | Unknown | Unknown | Pessimistic |
+| 7837 | Dwarf | Hermaphrodite | Low Class | Serious |
+| 7838 | Therianthrope | Female | Unknown | Diffident |
+| 7839 | Human | Hermaphrodite | High Class | Unknown |
+| 7840 | Demon | Unknown | Unknown | Diffident |
+| 7841 | Therianthrope | Unknown | Low Class | Passionate |
+| 7842 | Merfolk | Female | Unknown | Gentle |
+| 7843 | Dragonewt | Male | Middle Class | Diffident |
+| 7844 | Therianthrope | Female | High Class | Frivolous |
+| 7845 | Elf | Unknown | Middle Class | Pessimistic |
+| 7846 | Merfolk | Hermaphrodite | Low Class | Frivolous |
+| 7847 | Vampire | Hermaphrodite | Middle Class | Gentle |
+| 7848 | Vampire | Female | Unknown | Diffident |
+| 7849 | Merfolk | Unknown | High Class | Frivolous |
+| 7850 | Monster | Female | Unknown | Serious |
+| 7851 | Dwarf | Unknown | Unknown | Passionate |
+| 7852 | Unknown | Unknown | Middle Class | Serious |
+| 7853 | Therianthrope | Unknown | Middle Class | Gentle |
+| 7854 | Dragonewt | Unknown | Low Class | Confident |
+| 7855 | Dragonewt | Unknown | Low Class | Cool |
+| 7856 | Human | Unknown | Middle Class | Frivolous |
+| 7857 | Monster | Male | Middle Class | Optimistic |
+| 7858 | Elf | Hermaphrodite | Middle Class | Serious |
+| 7859 | Elf | Unknown | Low Class | Serious |
+| 7860 | Angel | Male | Low Class | Optimistic |
+| 7861 | Dragonewt | Unknown | Low Class | Passionate |
+| 7862 | Elf | Male | Middle Class | Optimistic |
+| 7863 | Demon | Female | Middle Class | Diffident |
+| 7864 | Therianthrope | Hermaphrodite | High Class | Cool |
+| 7865 | Merfolk | Hermaphrodite | High Class | Diffident |
+| 7866 | Unknown | Male | Low Class | Gentle |
+| 7867 | Angel | Female | Unknown | Diffident |
+| 7868 | Unknown | Unknown | Middle Class | Frivolous |
+| 7869 | Merfolk | Female | Low Class | Frivolous |
+| 7870 | Dragonewt | Male | Unknown | Pessimistic |
+| 7871 | Vampire | Male | Unknown | Diffident |
+| 7872 | Monster | Hermaphrodite | Low Class | Cool |
+| 7873 | Monster | Unknown | Middle Class | Unknown |
+| 7874 | Therianthrope | Female | High Class | Unknown |
+| 7875 | Dragonewt | Unknown | Middle Class | Gentle |
+| 7876 | Monster | Hermaphrodite | High Class | Optimistic |
+| 7877 | Elf | Male | High Class | Frivolous |
+| 7878 | Dragonewt | Female | Low Class | Diffident |
+| 7879 | Dwarf | Female | Low Class | Serious |
+| 7880 | Elf | Unknown | Low Class | Serious |
+| 7881 | Dragonewt | Male | Unknown | Cool |
+| 7882 | Human | Unknown | Low Class | Serious |
+| 7883 | Merfolk | Unknown | Low Class | Passionate |
+| 7884 | Monster | Female | Middle Class | Frivolous |
+| 7885 | Unknown | Unknown | Low Class | Gentle |
+| 7886 | Dwarf | Hermaphrodite | Unknown | Cool |
+| 7887 | Merfolk | Female | Unknown | Diffident |
+| 7888 | Unknown | Hermaphrodite | Middle Class | Rough |
+| 7889 | Merfolk | Male | Low Class | Cool |
+| 7890 | Unknown | Male | Middle Class | Cool |
+| 7891 | Merfolk | Female | Low Class | Diffident |
+| 7892 | Therianthrope | Female | Unknown | Confident |
+| 7893 | Human | Hermaphrodite | High Class | Frivolous |
+| 7894 | Unknown | Female | High Class | Unknown |
+| 7895 | Unknown | Unknown | High Class | Pessimistic |
+| 7896 | Monster | Unknown | Middle Class | Pessimistic |
+| 7897 | Therianthrope | Male | Unknown | Pessimistic |
+| 7898 | Unknown | Female | Low Class | Confident |
+| 7899 | Dragonewt | Female | Middle Class | Gentle |
+| 7900 | Vampire | Male | Middle Class | Frivolous |
+| 7901 | Human | Unknown | Middle Class | Passionate |
+| 7902 | Dwarf | Unknown | Low Class | Unknown |
+| 7903 | Dwarf | Hermaphrodite | High Class | Optimistic |
+| 7904 | Human | Unknown | Low Class | Cool |
+| 7905 | Monster | Female | Unknown | Pessimistic |
+| 7906 | Demon | Male | High Class | Diffident |
+| 7907 | Unknown | Unknown | High Class | Rough |
+| 7908 | Dragonewt | Unknown | Low Class | Frivolous |
+| 7909 | Merfolk | Female | Middle Class | Cool |
+| 7910 | Angel | Hermaphrodite | Middle Class | Unknown |
+| 7911 | Human | Hermaphrodite | High Class | Serious |
+| 7912 | Angel | Male | Middle Class | Cool |
+| 7913 | Human | Hermaphrodite | High Class | Passionate |
+| 7914 | Vampire | Unknown | Unknown | Diffident |
+| 7915 | Monster | Male | Low Class | Gentle |
+| 7916 | Vampire | Unknown | Unknown | Unknown |
+| 7917 | Dwarf | Male | Low Class | Passionate |
+| 7918 | Angel | Unknown | Low Class | Cool |
+| 7919 | Human | Female | High Class | Unknown |
+| 7920 | Therianthrope | Unknown | Low Class | Unknown |
+| 7921 | Unknown | Hermaphrodite | Low Class | Rough |
+| 7922 | Monster | Female | High Class | Confident |
+| 7923 | Human | Female | Middle Class | Gentle |
+| 7924 | Dwarf | Male | High Class | Unknown |
+| 7925 | Merfolk | Male | Low Class | Frivolous |
+| 7926 | Merfolk | Female | Unknown | Optimistic |
+| 7927 | Elf | Male | Unknown | Pessimistic |
+| 7928 | Merfolk | Male | High Class | Serious |
+| 7929 | Human | Female | High Class | Pessimistic |
+| 7930 | Monster | Female | High Class | Gentle |
+| 7931 | Dragonewt | Female | Low Class | Pessimistic |
+| 7932 | Unknown | Hermaphrodite | Middle Class | Serious |
+| 7933 | Elf | Hermaphrodite | Unknown | Unknown |
+| 7934 | Dwarf | Male | Middle Class | Unknown |
+| 7935 | Angel | Hermaphrodite | Middle Class | Optimistic |
+| 7936 | Monster | Unknown | Middle Class | Unknown |
+| 7937 | Vampire | Hermaphrodite | High Class | Passionate |
+| 7938 | Angel | Male | Middle Class | Unknown |
+| 7939 | Monster | Male | Middle Class | Cool |
+| 7940 | Unknown | Male | Unknown | Passionate |
+| 7941 | Elf | Female | High Class | Serious |
+| 7942 | Monster | Unknown | Unknown | Optimistic |
+| 7943 | Angel | Hermaphrodite | High Class | Frivolous |
+| 7944 | Unknown | Unknown | Low Class | Confident |
+| 7945 | Vampire | Female | High Class | Gentle |
+| 7946 | Monster | Female | Middle Class | Pessimistic |
+| 7947 | Therianthrope | Hermaphrodite | Low Class | Frivolous |
+| 7948 | Dragonewt | Hermaphrodite | High Class | Confident |
+| 7949 | Monster | Male | Unknown | Cool |
+| 7950 | Dragonewt | Hermaphrodite | Low Class | Diffident |
+| 7951 | Human | Female | High Class | Optimistic |
+| 7952 | Unknown | Unknown | Middle Class | Passionate |
+| 7953 | Elf | Unknown | High Class | Diffident |
+| 7954 | Dragonewt | Male | High Class | Cool |
+| 7955 | Monster | Unknown | High Class | Passionate |
+| 7956 | Human | Unknown | High Class | Rough |
+| 7957 | Unknown | Hermaphrodite | Unknown | Pessimistic |
+| 7958 | Human | Female | Middle Class | Optimistic |
+| 7959 | Therianthrope | Unknown | High Class | Serious |
+| 7960 | Vampire | Hermaphrodite | Unknown | Gentle |
+| 7961 | Dragonewt | Male | Middle Class | Diffident |
+| 7962 | Merfolk | Female | Middle Class | Unknown |
+| 7963 | Unknown | Female | Unknown | Serious |
+| 7964 | Demon | Unknown | High Class | Frivolous |
+| 7965 | Dwarf | Male | Low Class | Rough |
+| 7966 | Demon | Male | High Class | Pessimistic |
+| 7967 | Vampire | Hermaphrodite | High Class | Serious |
+| 7968 | Therianthrope | Male | High Class | Gentle |
+| 7969 | Unknown | Female | Middle Class | Passionate |
+| 7970 | Demon | Hermaphrodite | Low Class | Pessimistic |
+| 7971 | Human | Hermaphrodite | Low Class | Passionate |
+| 7972 | Angel | Unknown | High Class | Optimistic |
+| 7973 | Dwarf | Female | High Class | Optimistic |
+| 7974 | Angel | Female | Middle Class | Diffident |
+| 7975 | Demon | Unknown | Middle Class | Confident |
+| 7976 | Elf | Female | Low Class | Cool |
+| 7977 | Merfolk | Unknown | Low Class | Passionate |
+| 7978 | Monster | Male | Low Class | Serious |
+| 7979 | Therianthrope | Male | High Class | Pessimistic |
+| 7980 | Merfolk | Male | Unknown | Rough |
+| 7981 | Unknown | Hermaphrodite | Unknown | Diffident |
+| 7982 | Unknown | Hermaphrodite | Middle Class | Cool |
+| 7983 | Human | Hermaphrodite | Low Class | Unknown |
+| 7984 | Unknown | Female | High Class | Frivolous |
+| 7985 | Unknown | Unknown | High Class | Frivolous |
+| 7986 | Monster | Unknown | Middle Class | Pessimistic |
+| 7987 | Unknown | Female | Middle Class | Gentle |
+| 7988 | Therianthrope | Unknown | Low Class | Serious |
+| 7989 | Human | Male | Low Class | Confident |
+| 7990 | Dragonewt | Hermaphrodite | Low Class | Rough |
+| 7991 | Unknown | Female | Middle Class | Passionate |
+| 7992 | Dwarf | Unknown | High Class | Diffident |
+| 7993 | Dragonewt | Female | High Class | Optimistic |
+| 7994 | Elf | Unknown | High Class | Confident |
+| 7995 | Unknown | Unknown | Low Class | Passionate |
+| 7996 | Angel | Female | Low Class | Serious |
+| 7997 | Elf | Female | Low Class | Gentle |
+| 7998 | Angel | Hermaphrodite | Middle Class | Rough |
+| 7999 | Human | Unknown | Unknown | Confident |
+| 8000 | Dragonewt | Female | High Class | Frivolous |
