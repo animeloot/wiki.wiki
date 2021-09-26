@@ -44,5 +44,5 @@ https://bscscan.com/address/0x65f8c35a956a50b91b414a9d7390a9757f6d6656
 [#213: BSC版・異世界転生アニメをみんなでつくる「AnimeLoot」、”設計資料”となる「初期設定レプリカNFT」を無料配布！（GAS代のみかかります）](https://note.com/otakucoin/n/n12b6fe87a553)
 
 ## 開発参考URL
-[https://hide.ac/articles/yGimOSXRt](【Loot】【Solidity】第一回コントラクト輪読会レポート〜Lootのコントラクトを皆で読みながら理解を深めよう〜 | でりおてんちょー)
+[【Loot】【Solidity】第一回コントラクト輪読会レポート〜Lootのコントラクトを皆で読みながら理解を深めよう〜 | でりおてんちょー](https://hide.ac/articles/yGimOSXRt)
 [AGLDソース](https://github.com/wpapper/AdventureGold)
