@@ -42,3 +42,6 @@ https://bscscan.com/address/0x65f8c35a956a50b91b414a9d7390a9757f6d6656
 [#205: GAS代いらずで「AnimeLoot」に参加できる『Synthetic AnimeLoot（分身版）』をローンチ](https://note.com/otakucoin/n/nb4f47093c962)  
 [#206: 異世界転生アニメをみんなでつくる「AnimeLoot」Polygon版配布開始、”設計資料”となる「初期設定レプリカNFT」を無料配布！](https://note.com/otakucoin/n/n584df0a1d631)  
 [#213: BSC版・異世界転生アニメをみんなでつくる「AnimeLoot」、”設計資料”となる「初期設定レプリカNFT」を無料配布！（GAS代のみかかります）](https://note.com/otakucoin/n/n12b6fe87a553)
+
+## 開発参考URL
+[AGLDソース](https://github.com/wpapper/AdventureGold)
