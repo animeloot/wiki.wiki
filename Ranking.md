@@ -1652,120 +1652,120 @@
 | 4747 位<br> 6 個 ( 0.075 %)| Species: Elf<br>Sex: Male<br>Heritage: Low Class<br>Personality: Gentle | 4598, 4715, 4923, 5923, 7054, 7541 |  
 | 4747 位<br> 6 個 ( 0.075 %)| Species: Angel<br>Sex: Female<br>Heritage: High Class<br>Personality: Unknown | 5229, 5380, 5530, 5979, 6802, 7196 |  
 | 4747 位<br> 6 個 ( 0.075 %)| Species: Angel<br>Sex: Male<br>Heritage: High Class<br>Personality: Optimistic | 5544, 5750, 6235, 6363, 6662, 7313 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 11, 530, 1245, 1580, 2192, 2769, 5608 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Male<br>Heritage: Unknown<br>Personality: Confident | 28, 975, 2727, 4300, 5390, 6492, 6895 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Male<br>Heritage: Low Class<br>Personality: Serious | 36, 2542, 2693, 5180, 5183, 5473, 7507 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 42, 1809, 1994, 2224, 4161, 5507, 7970 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 47, 1217, 1863, 2281, 2888, 3398, 3532 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Gentle | 51, 426, 2934, 3683, 5065, 5739, 7333 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 70, 843, 3613, 4962, 5842, 5932, 7502 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Rough | 82, 872, 2312, 3244, 3724, 3725, 4115 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Rough | 85, 2141, 2511, 2829, 3307, 3553, 3796 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 149, 427, 2773, 3291, 5653, 7155, 7935 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 164, 677, 2991, 3179, 4776, 5378, 7566 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Female<br>Heritage: Unknown<br>Personality: Frivolous | 177, 1553, 1562, 3426, 3758, 3903, 6385 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 209, 4815, 5082, 5584, 5900, 7699, 7845 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Male<br>Heritage: Low Class<br>Personality: Confident | 214, 817, 3948, 4114, 4802, 5495, 5611 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 239, 466, 671, 2159, 2758, 3601, 7530 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 242, 2287, 3340, 4572, 4747, 6872, 7284 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: Unknown<br>Personality: Cool | 245, 4867, 5006, 5516, 7058, 7647, 7687 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Passionate | 262, 402, 5325, 6058, 6087, 6345, 7779 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 270, 2240, 3356, 4646, 5375, 6343, 7918 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 341, 1024, 1403, 2291, 4830, 7124, 7560 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Passionate | 348, 1525, 3902, 4249, 4343, 4862, 7841 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Serious | 354, 1514, 1734, 4826, 5099, 5106, 6021 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Rough | 358, 711, 933, 2286, 2767, 3038, 3849 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Passionate | 360, 755, 1915, 2798, 3707, 5112, 6977 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 373, 1318, 2858, 6314, 6582, 7221, 7292 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Unknown | 379, 2752, 5436, 6352, 6633, 6954, 7839 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 383, 1004, 1936, 2594, 2943, 5715, 7573 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 385, 813, 1747, 2273, 2360, 2707, 6726 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Pessimistic | 386, 1066, 1249, 1973, 3709, 7467, 7946 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Pessimistic | 387, 2430, 2779, 3496, 5815, 6496, 6964 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 388, 2261, 2443, 2476, 3320, 3988, 4921 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Optimistic | 408, 597, 3147, 4059, 4883, 5164, 6110 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Cool | 429, 710, 2269, 3324, 5087, 6070, 6353 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: Unknown<br>Personality: Confident | 451, 756, 2206, 2748, 4131, 5746, 7367 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Merfolk<br>Sex: Female<br>Heritage: High Class<br>Personality: Passionate | 486, 1208, 1444, 1517, 2422, 5305, 6579 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 495, 1738, 2485, 3646, 4005, 6024, 7604 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Female<br>Heritage: Unknown<br>Personality: Diffident | 518, 3366, 3894, 4051, 4201, 7344, 7848 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Serious | 535, 1494, 2145, 4456, 5220, 5222, 7214 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Rough | 569, 1100, 1214, 3212, 5560, 6559, 6819 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 578, 891, 1659, 2057, 5465, 5482, 6091 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Serious | 600, 726, 2383, 3213, 4583, 5890, 6691 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Frivolous | 651, 1623, 3119, 3196, 6724, 6855, 7158 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Gentle | 657, 2106, 2246, 4513, 4611, 5684, 5893 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 675, 1592, 3046, 3071, 3312, 3459, 6867 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 676, 678, 1633, 3170, 4841, 6386, 6890 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Male<br>Heritage: Low Class<br>Personality: Cool | 697, 1467, 1881, 2979, 3876, 5024, 6038 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Merfolk<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Pessimistic | 699, 2562, 4148, 5242, 5620, 5908, 6102 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Female<br>Heritage: High Class<br>Personality: Unknown | 717, 1080, 1345, 1826, 2997, 7131, 7894 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Gentle | 751, 969, 2073, 4866, 5104, 6054, 7382 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Unknown | 772, 1045, 2431, 3488, 4641, 4696, 5860 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Female<br>Heritage: High Class<br>Personality: Optimistic | 784, 1187, 3226, 3243, 6030, 6031, 7951 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Male<br>Heritage: Low Class<br>Personality: Gentle | 797, 1039, 3321, 3326, 5665, 6823, 7866 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Pessimistic | 814, 2241, 3455, 4322, 4616, 6256, 6957 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Optimistic | 816, 1887, 2179, 3517, 4024, 6807, 7025 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Diffident | 820, 1229, 1556, 3108, 3491, 5315, 6145 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Female<br>Heritage: Low Class<br>Personality: Frivolous | 826, 2065, 3487, 5226, 5255, 5732, 7215 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Merfolk<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Cool | 858, 1083, 1551, 2622, 3676, 4872, 5276 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Male<br>Heritage: Low Class<br>Personality: Pessimistic | 859, 1541, 3714, 4073, 4492, 4922, 7205 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Frivolous | 881, 2614, 3271, 5370, 5792, 5820, 7943 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Gentle | 889, 1999, 2776, 2855, 3542, 3869, 4893 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Passionate | 908, 3602, 4132, 5261, 5672, 5814, 6200 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 937, 1239, 1886, 2661, 3733, 4265, 6186 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 942, 2797, 3364, 4650, 5691, 6249, 6569 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 943, 1684, 4074, 4414, 4663, 5218, 5995 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Serious | 964, 3106, 3371, 3956, 4612, 6753, 7802 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Serious | 983, 1889, 3259, 3396, 5347, 5763, 6548 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 997, 1774, 2185, 4909, 5149, 5245, 5581 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 1000, 1019, 1759, 3257, 4309, 6387, 6549 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Optimistic | 1033, 2171, 4624, 4694, 5307, 5639, 6282 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Diffident | 1036, 2605, 2611, 2833, 3394, 5206, 5593 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 1047, 1144, 4631, 5917, 6136, 7233, 7474 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Passionate | 1071, 1876, 2310, 3503, 3996, 5576, 6426 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Human<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Cool | 1075, 2323, 2498, 2585, 3737, 4993, 6779 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Low Class<br>Personality: Gentle | 1108, 2545, 3273, 3386, 4179, 6520, 7423 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 1152, 1380, 1384, 1458, 5602, 7896, 7986 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 1162, 1284, 2953, 3437, 6663, 6671, 7518 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Frivolous | 1201, 4157, 4375, 5327, 6722, 7197, 7786 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Cool | 1223, 1750, 2871, 4964, 5344, 7247, 7277 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 1250, 1745, 3174, 4675, 5021, 5619, 7236 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Diffident | 1261, 2589, 2624, 2864, 3556, 4832, 5819 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 1272, 1859, 2429, 3006, 3192, 4169, 5139 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: High Class<br>Personality: Frivolous | 1273, 1473, 1979, 2837, 3063, 6098, 7844 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Unknown | 1321, 1701, 2303, 2390, 7226, 7740, 7910 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Optimistic | 1416, 1794, 3539, 3824, 4250, 4575, 6593 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Diffident | 1440, 2644, 3221, 4442, 4470, 6843, 7707 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Merfolk<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 1462, 4682, 4995, 5163, 5836, 7680, 7849 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Frivolous | 1508, 1878, 2221, 4213, 4945, 5960, 7908 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Cool | 1548, 1772, 2260, 2497, 4780, 5337, 7793 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Rough | 1590, 1875, 3016, 3191, 5424, 5791, 7637 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: Low Class<br>Personality: Cool | 1620, 1781, 2447, 3160, 5478, 6527, 7492 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Confident | 1630, 2190, 3099, 3494, 4463, 5761, 7994 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Serious | 1655, 2075, 2245, 3129, 4719, 6004, 6798 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Unknown | 1665, 3120, 5870, 6664, 6775, 7630, 7902 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Female<br>Heritage: Low Class<br>Personality: Passionate | 1744, 2160, 2457, 3379, 4810, 4843, 5492 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Optimistic | 1760, 3188, 3493, 3891, 6341, 6616, 6861 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Unknown<br>Personality: Unknown | 1766, 3287, 3409, 3742, 5324, 5538, 7366 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 1805, 5374, 6302, 6427, 7036, 7814, 7855 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Rough | 1834, 2378, 2725, 2879, 3258, 3641, 6389 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Female<br>Heritage: Low Class<br>Personality: Confident | 1911, 2134, 2612, 2741, 3441, 6065, 7638 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Rough | 1924, 3693, 4468, 4657, 4807, 5130, 7776 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Serious | 1960, 2082, 2601, 2751, 3040, 4801, 7291 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 2105, 2301, 2481, 2636, 3268, 3594, 7187 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Frivolous | 2114, 3949, 4238, 4710, 6804, 6917, 7947 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Frivolous | 2283, 2811, 2815, 2941, 5628, 6456, 6881 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Female<br>Heritage: Unknown<br>Personality: Confident | 2417, 4229, 4602, 4887, 6508, 7688, 7775 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 2547, 3535, 4407, 4505, 4957, 5132, 6163 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Demon<br>Sex: Male<br>Heritage: Low Class<br>Personality: Confident | 2676, 3863, 4681, 6039, 6219, 6565, 6689 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Passionate | 2835, 4140, 6019, 6206, 6561, 6641, 7108 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Elf<br>Sex: Male<br>Heritage: High Class<br>Personality: Frivolous | 3090, 4444, 4479, 5110, 5128, 5935, 7877 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Female<br>Heritage: Unknown<br>Personality: Unknown | 3103, 4665, 5111, 5615, 6085, 6128, 6830 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Optimistic | 3201, 3477, 4327, 5539, 5720, 6402, 7717 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Vampire<br>Sex: Male<br>Heritage: High Class<br>Personality: Pessimistic | 3591, 4136, 4346, 4931, 5051, 5578, 7598 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 3973, 4971, 6069, 6419, 6882, 7113, 7816 |  
-| 6067 位<br> 7 個 ( 0.08750000000000001 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Unknown | 4267, 5012, 5284, 5934, 6045, 6516, 7554 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 11, 530, 1245, 1580, 2192, 2769, 5608 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Male<br>Heritage: Unknown<br>Personality: Confident | 28, 975, 2727, 4300, 5390, 6492, 6895 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Male<br>Heritage: Low Class<br>Personality: Serious | 36, 2542, 2693, 5180, 5183, 5473, 7507 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 42, 1809, 1994, 2224, 4161, 5507, 7970 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 47, 1217, 1863, 2281, 2888, 3398, 3532 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Gentle | 51, 426, 2934, 3683, 5065, 5739, 7333 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 70, 843, 3613, 4962, 5842, 5932, 7502 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Rough | 82, 872, 2312, 3244, 3724, 3725, 4115 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Rough | 85, 2141, 2511, 2829, 3307, 3553, 3796 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 149, 427, 2773, 3291, 5653, 7155, 7935 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 164, 677, 2991, 3179, 4776, 5378, 7566 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Female<br>Heritage: Unknown<br>Personality: Frivolous | 177, 1553, 1562, 3426, 3758, 3903, 6385 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 209, 4815, 5082, 5584, 5900, 7699, 7845 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Male<br>Heritage: Low Class<br>Personality: Confident | 214, 817, 3948, 4114, 4802, 5495, 5611 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 239, 466, 671, 2159, 2758, 3601, 7530 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 242, 2287, 3340, 4572, 4747, 6872, 7284 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: Unknown<br>Personality: Cool | 245, 4867, 5006, 5516, 7058, 7647, 7687 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Passionate | 262, 402, 5325, 6058, 6087, 6345, 7779 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 270, 2240, 3356, 4646, 5375, 6343, 7918 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 341, 1024, 1403, 2291, 4830, 7124, 7560 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Passionate | 348, 1525, 3902, 4249, 4343, 4862, 7841 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Serious | 354, 1514, 1734, 4826, 5099, 5106, 6021 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Rough | 358, 711, 933, 2286, 2767, 3038, 3849 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Passionate | 360, 755, 1915, 2798, 3707, 5112, 6977 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 373, 1318, 2858, 6314, 6582, 7221, 7292 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Unknown | 379, 2752, 5436, 6352, 6633, 6954, 7839 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 383, 1004, 1936, 2594, 2943, 5715, 7573 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 385, 813, 1747, 2273, 2360, 2707, 6726 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Pessimistic | 386, 1066, 1249, 1973, 3709, 7467, 7946 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Pessimistic | 387, 2430, 2779, 3496, 5815, 6496, 6964 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 388, 2261, 2443, 2476, 3320, 3988, 4921 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Male<br>Heritage: High Class<br>Personality: Optimistic | 408, 597, 3147, 4059, 4883, 5164, 6110 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Cool | 429, 710, 2269, 3324, 5087, 6070, 6353 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: Unknown<br>Personality: Confident | 451, 756, 2206, 2748, 4131, 5746, 7367 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Merfolk<br>Sex: Female<br>Heritage: High Class<br>Personality: Passionate | 486, 1208, 1444, 1517, 2422, 5305, 6579 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Male<br>Heritage: High Class<br>Personality: Confident | 495, 1738, 2485, 3646, 4005, 6024, 7604 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Female<br>Heritage: Unknown<br>Personality: Diffident | 518, 3366, 3894, 4051, 4201, 7344, 7848 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Serious | 535, 1494, 2145, 4456, 5220, 5222, 7214 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Rough | 569, 1100, 1214, 3212, 5560, 6559, 6819 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 578, 891, 1659, 2057, 5465, 5482, 6091 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Serious | 600, 726, 2383, 3213, 4583, 5890, 6691 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Frivolous | 651, 1623, 3119, 3196, 6724, 6855, 7158 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Gentle | 657, 2106, 2246, 4513, 4611, 5684, 5893 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 675, 1592, 3046, 3071, 3312, 3459, 6867 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 676, 678, 1633, 3170, 4841, 6386, 6890 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Male<br>Heritage: Low Class<br>Personality: Cool | 697, 1467, 1881, 2979, 3876, 5024, 6038 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Merfolk<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Pessimistic | 699, 2562, 4148, 5242, 5620, 5908, 6102 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Female<br>Heritage: High Class<br>Personality: Unknown | 717, 1080, 1345, 1826, 2997, 7131, 7894 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Gentle | 751, 969, 2073, 4866, 5104, 6054, 7382 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Unknown | 772, 1045, 2431, 3488, 4641, 4696, 5860 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Female<br>Heritage: High Class<br>Personality: Optimistic | 784, 1187, 3226, 3243, 6030, 6031, 7951 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Male<br>Heritage: Low Class<br>Personality: Gentle | 797, 1039, 3321, 3326, 5665, 6823, 7866 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Pessimistic | 814, 2241, 3455, 4322, 4616, 6256, 6957 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Optimistic | 816, 1887, 2179, 3517, 4024, 6807, 7025 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Diffident | 820, 1229, 1556, 3108, 3491, 5315, 6145 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Female<br>Heritage: Low Class<br>Personality: Frivolous | 826, 2065, 3487, 5226, 5255, 5732, 7215 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Merfolk<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Cool | 858, 1083, 1551, 2622, 3676, 4872, 5276 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Male<br>Heritage: Low Class<br>Personality: Pessimistic | 859, 1541, 3714, 4073, 4492, 4922, 7205 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Frivolous | 881, 2614, 3271, 5370, 5792, 5820, 7943 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Gentle | 889, 1999, 2776, 2855, 3542, 3869, 4893 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Passionate | 908, 3602, 4132, 5261, 5672, 5814, 6200 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 937, 1239, 1886, 2661, 3733, 4265, 6186 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 942, 2797, 3364, 4650, 5691, 6249, 6569 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Pessimistic | 943, 1684, 4074, 4414, 4663, 5218, 5995 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Serious | 964, 3106, 3371, 3956, 4612, 6753, 7802 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Serious | 983, 1889, 3259, 3396, 5347, 5763, 6548 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 997, 1774, 2185, 4909, 5149, 5245, 5581 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 1000, 1019, 1759, 3257, 4309, 6387, 6549 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Optimistic | 1033, 2171, 4624, 4694, 5307, 5639, 6282 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Diffident | 1036, 2605, 2611, 2833, 3394, 5206, 5593 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 1047, 1144, 4631, 5917, 6136, 7233, 7474 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Passionate | 1071, 1876, 2310, 3503, 3996, 5576, 6426 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Human<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Cool | 1075, 2323, 2498, 2585, 3737, 4993, 6779 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Low Class<br>Personality: Gentle | 1108, 2545, 3273, 3386, 4179, 6520, 7423 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Pessimistic | 1152, 1380, 1384, 1458, 5602, 7896, 7986 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 1162, 1284, 2953, 3437, 6663, 6671, 7518 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Frivolous | 1201, 4157, 4375, 5327, 6722, 7197, 7786 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Cool | 1223, 1750, 2871, 4964, 5344, 7247, 7277 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 1250, 1745, 3174, 4675, 5021, 5619, 7236 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Diffident | 1261, 2589, 2624, 2864, 3556, 4832, 5819 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Gentle | 1272, 1859, 2429, 3006, 3192, 4169, 5139 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: High Class<br>Personality: Frivolous | 1273, 1473, 1979, 2837, 3063, 6098, 7844 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Unknown | 1321, 1701, 2303, 2390, 7226, 7740, 7910 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Optimistic | 1416, 1794, 3539, 3824, 4250, 4575, 6593 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Diffident | 1440, 2644, 3221, 4442, 4470, 6843, 7707 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Merfolk<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 1462, 4682, 4995, 5163, 5836, 7680, 7849 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Frivolous | 1508, 1878, 2221, 4213, 4945, 5960, 7908 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Cool | 1548, 1772, 2260, 2497, 4780, 5337, 7793 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Rough | 1590, 1875, 3016, 3191, 5424, 5791, 7637 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: Low Class<br>Personality: Cool | 1620, 1781, 2447, 3160, 5478, 6527, 7492 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Confident | 1630, 2190, 3099, 3494, 4463, 5761, 7994 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Serious | 1655, 2075, 2245, 3129, 4719, 6004, 6798 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Unknown | 1665, 3120, 5870, 6664, 6775, 7630, 7902 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Female<br>Heritage: Low Class<br>Personality: Passionate | 1744, 2160, 2457, 3379, 4810, 4843, 5492 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Optimistic | 1760, 3188, 3493, 3891, 6341, 6616, 6861 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Hermaphrodite<br>Heritage: Unknown<br>Personality: Unknown | 1766, 3287, 3409, 3742, 5324, 5538, 7366 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 1805, 5374, 6302, 6427, 7036, 7814, 7855 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Rough | 1834, 2378, 2725, 2879, 3258, 3641, 6389 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Female<br>Heritage: Low Class<br>Personality: Confident | 1911, 2134, 2612, 2741, 3441, 6065, 7638 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Rough | 1924, 3693, 4468, 4657, 4807, 5130, 7776 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Serious | 1960, 2082, 2601, 2751, 3040, 4801, 7291 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Angel<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Optimistic | 2105, 2301, 2481, 2636, 3268, 3594, 7187 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Therianthrope<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Frivolous | 2114, 3949, 4238, 4710, 6804, 6917, 7947 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Frivolous | 2283, 2811, 2815, 2941, 5628, 6456, 6881 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Female<br>Heritage: Unknown<br>Personality: Confident | 2417, 4229, 4602, 4887, 6508, 7688, 7775 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Optimistic | 2547, 3535, 4407, 4505, 4957, 5132, 6163 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Demon<br>Sex: Male<br>Heritage: Low Class<br>Personality: Confident | 2676, 3863, 4681, 6039, 6219, 6565, 6689 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Passionate | 2835, 4140, 6019, 6206, 6561, 6641, 7108 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Elf<br>Sex: Male<br>Heritage: High Class<br>Personality: Frivolous | 3090, 4444, 4479, 5110, 5128, 5935, 7877 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Female<br>Heritage: Unknown<br>Personality: Unknown | 3103, 4665, 5111, 5615, 6085, 6128, 6830 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Optimistic | 3201, 3477, 4327, 5539, 5720, 6402, 7717 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Vampire<br>Sex: Male<br>Heritage: High Class<br>Personality: Pessimistic | 3591, 4136, 4346, 4931, 5051, 5578, 7598 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 3973, 4971, 6069, 6419, 6882, 7113, 7816 |  
+| 6067 位<br> 7 個 ( 0.0875 %)| Species: Dragonewt<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Unknown | 4267, 5012, 5284, 5934, 6045, 6516, 7554 |  
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Serious | 8, 101, 244, 418, 1718, 3776, 6783, 7418 |  
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Frivolous | 31, 709, 1331, 2557, 3536, 3992, 6796, 7064 |  
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Angel<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Confident | 62, 732, 1696, 2930, 3105, 3857, 7143, 7493 |  
@@ -1840,37 +1840,37 @@
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Merfolk<br>Sex: Male<br>Heritage: High Class<br>Personality: Passionate | 2679, 4031, 4063, 4260, 5168, 5345, 6656, 7290 |  
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Dragonewt<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Confident | 2881, 3238, 5912, 6130, 6547, 6572, 7777, 7948 |  
 | 6865 位<br> 8 個 ( 0.1 %)| Species: Merfolk<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Gentle | 3279, 3964, 4686, 5213, 5513, 5610, 6109, 7761 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Diffident | 14, 229, 1133, 1951, 2259, 4813, 5711, 7599, 7600 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Female<br>Heritage: Unknown<br>Personality: Rough | 54, 92, 1672, 3043, 3140, 5395, 6281, 7050, 7625 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 192, 216, 1035, 1175, 2056, 3052, 3214, 4808, 7397 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Female<br>Heritage: High Class<br>Personality: Diffident | 280, 688, 3025, 3107, 4816, 5281, 5354, 6105, 7491 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 286, 506, 2927, 3864, 4154, 5135, 5980, 6514, 6754 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Rough | 304, 624, 1278, 1883, 2098, 2701, 4584, 5636, 7759 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Unknown<br>Personality: Serious | 325, 1060, 1788, 2203, 2518, 2926, 3705, 4172, 5192 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 350, 599, 2122, 2743, 3290, 4015, 4954, 5109, 5654 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Therianthrope<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 413, 1196, 1682, 2453, 3916, 5863, 6225, 7724, 7897 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Merfolk<br>Sex: Female<br>Heritage: Low Class<br>Personality: Serious | 497, 750, 919, 3622, 4350, 4385, 4959, 6732, 7535 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Demon<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Unknown | 568, 842, 1520, 1992, 3571, 4335, 4466, 4946, 6970 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Merfolk<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Unknown | 573, 1447, 1847, 3499, 3727, 4289, 5033, 5264, 7160 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 579, 1692, 2062, 2474, 2973, 2994, 3623, 5120, 7985 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Diffident | 586, 984, 1613, 1892, 4569, 4804, 5037, 7081, 7832 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Passionate | 742, 1055, 1238, 1858, 3254, 4258, 5353, 6044, 6654 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Angel<br>Sex: Female<br>Heritage: Low Class<br>Personality: Unknown | 819, 2468, 4208, 5124, 5452, 5635, 6948, 7325, 7458 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Serious | 960, 1542, 2368, 2459, 2938, 3475, 3575, 4116, 5247 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Vampire<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 1059, 1396, 2335, 2682, 3183, 5671, 5786, 6224, 6692 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Merfolk<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Unknown | 1120, 1778, 2200, 2778, 3083, 3442, 4764, 4877, 5442 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Frivolous | 1232, 1810, 1947, 3413, 4143, 4886, 5076, 5367, 6336 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Human<br>Sex: Male<br>Heritage: Unknown<br>Personality: Diffident | 1281, 1295, 1555, 2846, 3156, 4126, 4578, 6376, 6574 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Vampire<br>Sex: Male<br>Heritage: Low Class<br>Personality: Unknown | 1317, 2464, 3269, 4269, 4393, 5150, 6790, 6935, 6950 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Dwarf<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Unknown | 1482, 1670, 3710, 3921, 4135, 4441, 6777, 7204, 7596 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Demon<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Diffident | 1516, 2757, 3164, 3233, 3681, 5010, 5674, 6265, 7840 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Merfolk<br>Sex: Female<br>Heritage: High Class<br>Personality: Frivolous | 1573, 1683, 2341, 2804, 4518, 4785, 4939, 7321, 7346 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Frivolous | 1735, 1938, 2351, 2964, 3609, 4023, 4357, 6644, 7256 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Angel<br>Sex: Female<br>Heritage: High Class<br>Personality: Optimistic | 1846, 1964, 4828, 4906, 5517, 6595, 6620, 7401, 7668 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Angel<br>Sex: Male<br>Heritage: Unknown<br>Personality: Optimistic | 1954, 2268, 2384, 2602, 5146, 6223, 6476, 6576, 7053 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Demon<br>Sex: Male<br>Heritage: Unknown<br>Personality: Gentle | 1993, 2232, 2505, 3272, 4165, 5376, 7607, 7706, 7714 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Dragonewt<br>Sex: Female<br>Heritage: Unknown<br>Personality: Gentle | 3818, 4306, 4334, 4915, 6299, 6498, 6704, 7067, 7111 |  
-| 7457 位<br> 9 個 ( 0.11249999999999999 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: Unknown<br>Personality: Gentle | 4177, 4349, 4478, 5371, 5810, 6026, 6417, 6499, 6767 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Male<br>Heritage: High Class<br>Personality: Diffident | 14, 229, 1133, 1951, 2259, 4813, 5711, 7599, 7600 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Female<br>Heritage: Unknown<br>Personality: Rough | 54, 92, 1672, 3043, 3140, 5395, 6281, 7050, 7625 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Pessimistic | 192, 216, 1035, 1175, 2056, 3052, 3214, 4808, 7397 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Female<br>Heritage: High Class<br>Personality: Diffident | 280, 688, 3025, 3107, 4816, 5281, 5354, 6105, 7491 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Unknown<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Optimistic | 286, 506, 2927, 3864, 4154, 5135, 5980, 6514, 6754 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Rough | 304, 624, 1278, 1883, 2098, 2701, 4584, 5636, 7759 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Unknown<br>Personality: Serious | 325, 1060, 1788, 2203, 2518, 2926, 3705, 4172, 5192 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Female<br>Heritage: Low Class<br>Personality: Diffident | 350, 599, 2122, 2743, 3290, 4015, 4954, 5109, 5654 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Therianthrope<br>Sex: Male<br>Heritage: Unknown<br>Personality: Pessimistic | 413, 1196, 1682, 2453, 3916, 5863, 6225, 7724, 7897 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Merfolk<br>Sex: Female<br>Heritage: Low Class<br>Personality: Serious | 497, 750, 919, 3622, 4350, 4385, 4959, 6732, 7535 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Demon<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Unknown | 568, 842, 1520, 1992, 3571, 4335, 4466, 4946, 6970 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Merfolk<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Unknown | 573, 1447, 1847, 3499, 3727, 4289, 5033, 5264, 7160 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Frivolous | 579, 1692, 2062, 2474, 2973, 2994, 3623, 5120, 7985 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Diffident | 586, 984, 1613, 1892, 4569, 4804, 5037, 7081, 7832 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Dragonewt<br>Sex: Male<br>Heritage: High Class<br>Personality: Passionate | 742, 1055, 1238, 1858, 3254, 4258, 5353, 6044, 6654 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Angel<br>Sex: Female<br>Heritage: Low Class<br>Personality: Unknown | 819, 2468, 4208, 5124, 5452, 5635, 6948, 7325, 7458 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Serious | 960, 1542, 2368, 2459, 2938, 3475, 3575, 4116, 5247 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Vampire<br>Sex: Male<br>Heritage: High Class<br>Personality: Serious | 1059, 1396, 2335, 2682, 3183, 5671, 5786, 6224, 6692 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Merfolk<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Unknown | 1120, 1778, 2200, 2778, 3083, 3442, 4764, 4877, 5442 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Unknown<br>Sex: Female<br>Heritage: Low Class<br>Personality: Frivolous | 1232, 1810, 1947, 3413, 4143, 4886, 5076, 5367, 6336 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Human<br>Sex: Male<br>Heritage: Unknown<br>Personality: Diffident | 1281, 1295, 1555, 2846, 3156, 4126, 4578, 6376, 6574 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Vampire<br>Sex: Male<br>Heritage: Low Class<br>Personality: Unknown | 1317, 2464, 3269, 4269, 4393, 5150, 6790, 6935, 6950 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Dwarf<br>Sex: Hermaphrodite<br>Heritage: Low Class<br>Personality: Unknown | 1482, 1670, 3710, 3921, 4135, 4441, 6777, 7204, 7596 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Demon<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Diffident | 1516, 2757, 3164, 3233, 3681, 5010, 5674, 6265, 7840 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Merfolk<br>Sex: Female<br>Heritage: High Class<br>Personality: Frivolous | 1573, 1683, 2341, 2804, 4518, 4785, 4939, 7321, 7346 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Human<br>Sex: Hermaphrodite<br>Heritage: Middle Class<br>Personality: Frivolous | 1735, 1938, 2351, 2964, 3609, 4023, 4357, 6644, 7256 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Angel<br>Sex: Female<br>Heritage: High Class<br>Personality: Optimistic | 1846, 1964, 4828, 4906, 5517, 6595, 6620, 7401, 7668 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Angel<br>Sex: Male<br>Heritage: Unknown<br>Personality: Optimistic | 1954, 2268, 2384, 2602, 5146, 6223, 6476, 6576, 7053 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Demon<br>Sex: Male<br>Heritage: Unknown<br>Personality: Gentle | 1993, 2232, 2505, 3272, 4165, 5376, 7607, 7706, 7714 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Dragonewt<br>Sex: Female<br>Heritage: Unknown<br>Personality: Gentle | 3818, 4306, 4334, 4915, 6299, 6498, 6704, 7067, 7111 |  
+| 7457 位<br> 9 個 ( 0.1125 %)| Species: Therianthrope<br>Sex: Female<br>Heritage: Unknown<br>Personality: Gentle | 4177, 4349, 4478, 5371, 5810, 6026, 6417, 6499, 6767 |  
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Angel<br>Sex: Male<br>Heritage: Unknown<br>Personality: Unknown | 7, 285, 422, 793, 1685, 1715, 2087, 3897, 4308, 6701 |  
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Merfolk<br>Sex: Hermaphrodite<br>Heritage: High Class<br>Personality: Diffident | 66, 400, 752, 3673, 3962, 4512, 5898, 6651, 7496, 7865 |  
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Therianthrope<br>Sex: Unknown<br>Heritage: High Class<br>Personality: Optimistic | 99, 485, 590, 1836, 2564, 4166, 4304, 4720, 5978, 6291 |  
@@ -1887,11 +1887,11 @@
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Unknown<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Passionate | 920, 1379, 1861, 2308, 2421, 2830, 3370, 4662, 7171, 7995 |  
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Dwarf<br>Sex: Male<br>Heritage: Middle Class<br>Personality: Unknown | 998, 1257, 1571, 3633, 4599, 5855, 5945, 7238, 7380, 7934 |  
 | 7736 位<br> 10 個 ( 0.125 %)| Species: Dwarf<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Diffident | 1639, 2691, 3926, 5548, 6020, 6079, 6921, 7070, 7293, 7732 |  
-| 7896 位<br> 11 個 ( 0.13749999999999998 %)| Species: Monster<br>Sex: Female<br>Heritage: Unknown<br>Personality: Confident | 26, 1529, 1601, 2521, 2555, 5368, 6328, 7134, 7391, 7453, 7578 |  
-| 7896 位<br> 11 個 ( 0.13749999999999998 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Serious | 234, 1058, 1333, 4134, 4716, 5045, 5169, 5319, 6787, 6822, 7045 |  
-| 7896 位<br> 11 個 ( 0.13749999999999998 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Confident | 482, 770, 1021, 1839, 2479, 3190, 4209, 5216, 5272, 5340, 7170 |  
-| 7896 位<br> 11 個 ( 0.13749999999999998 %)| Species: Unknown<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Pessimistic | 531, 1649, 3197, 3756, 3957, 4364, 5290, 5795, 6567, 6666, 7276 |  
-| 7896 位<br> 11 個 ( 0.13749999999999998 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 1169, 1569, 1673, 1728, 2064, 2373, 2579, 4307, 5115, 5546, 7511 |  
+| 7896 位<br> 11 個 ( 0.1375 %)| Species: Monster<br>Sex: Female<br>Heritage: Unknown<br>Personality: Confident | 26, 1529, 1601, 2521, 2555, 5368, 6328, 7134, 7391, 7453, 7578 |  
+| 7896 位<br> 11 個 ( 0.1375 %)| Species: Monster<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Serious | 234, 1058, 1333, 4134, 4716, 5045, 5169, 5319, 6787, 6822, 7045 |  
+| 7896 位<br> 11 個 ( 0.1375 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Middle Class<br>Personality: Confident | 482, 770, 1021, 1839, 2479, 3190, 4209, 5216, 5272, 5340, 7170 |  
+| 7896 位<br> 11 個 ( 0.1375 %)| Species: Unknown<br>Sex: Female<br>Heritage: Middle Class<br>Personality: Pessimistic | 531, 1649, 3197, 3756, 3957, 4364, 5290, 5795, 6567, 6666, 7276 |  
+| 7896 位<br> 11 個 ( 0.1375 %)| Species: Dwarf<br>Sex: Unknown<br>Heritage: Low Class<br>Personality: Cool | 1169, 1569, 1673, 1728, 2064, 2373, 2579, 4307, 5115, 5546, 7511 |  
 | 7951 位<br> 12 個 ( 0.15 %)| Species: Monster<br>Sex: Hermaphrodite<br>Heritage: Unknown<br>Personality: Cool | 22, 733, 2255, 3829, 3934, 4036, 4984, 5663, 6546, 7028, 7440, 7454 |  
 | 7951 位<br> 12 個 ( 0.15 %)| Species: Dwarf<br>Sex: Female<br>Heritage: Unknown<br>Personality: Cool | 444, 886, 1584, 1804, 2074, 3200, 3843, 5660, 6015, 6978, 7252, 7519 |  
 | 7975 位<br> 13 個 ( 0.1625 %)| Species: Merfolk<br>Sex: Unknown<br>Heritage: Unknown<br>Personality: Serious | 361, 589, 1301, 1617, 1942, 3136, 3984, 4022, 6480, 6507, 6727, 6792, 7597 |  
