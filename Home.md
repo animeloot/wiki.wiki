@@ -45,4 +45,6 @@ https://bscscan.com/address/0x65f8c35a956a50b91b414a9d7390a9757f6d6656
 
 ## 開発参考URL
 - [【Loot】【Solidity】第一回コントラクト輪読会レポート〜Lootのコントラクトを皆で読みながら理解を深めよう〜 | でりおてんちょー](https://hide.ac/articles/yGimOSXRt)
+- [Lootソース](https://etherscan.io/address/0xff9c1b15b16263c61d017ee9f65c50e4ae0113d7#code)
 - [AGLDソース](https://github.com/wpapper/AdventureGold)
+- [RugstoreIOソース](https://etherscan.io/address/0x868193f5743436b7052549e6a3640580a9355f27#code)
