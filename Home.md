@@ -22,6 +22,7 @@ AnimeLoot 公式Discord（招待コードは期限切れ）
 [2001 to 4000](Anime-Loot-Details-2001-to-4000)  
 [4001 to 6000](Anime-Loot-Details-4001-to-6000)  
 [6001 to 8000](Anime-Loot-Details-6001-to-8000)  
+[希少度ランキング](Ranking)  
 
 ## コントラクト
 - AnimeLoot  
