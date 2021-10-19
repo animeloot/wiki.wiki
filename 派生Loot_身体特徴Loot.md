@@ -18,9 +18,9 @@
 | ------------- | ------------- |
 | 身長(height) | とても高い(Very tall) / 高い(Tall) / 平均的(Medium) / 低い(Short) / とても低い(Very short) |
 | 体型(bodyShape) | 屈強(Strong) / 豊満(Plump) / 普通(Normal) / 細身(Slender) |
-| 特性の強弱(strengthOfRace) | 純粋(Pure) / ハーフ() / クォーター() / ワンエイス(one eighth) |
+| 特性の強弱(strengthOfRace) | 純粋(Pure) / ハーフ(Half) / クォーター(Quarter) / ワンエイス(One-eighth) |
 | 印象的な色 | 赤(Red) / 黄(Yellow) / 緑(Green) / 青(Blue) / 紫(Purple) / 白(White) / 黒(Black) / 紫(Purple) / 金(Gold) / 銀(Silver) |
-| 一番の特徴 | 健康的 / 色白 / 病弱 / ベイビーフェイス / 凛々しい、端正 / 怖そう / 魅力的 / 色気がある / 清潔 / 髪の色がxxxx / 髪型が長い、短い、ない / 髪質がxxx / 目が大きい / 目の色がxxx / 眠たそう / 独眼 / 声が高い / 声が低い / 顔に傷がある / 全身に傷がある / 渋い、ダンディー / ボーイッシュ / 神秘的 / 髭が長い / 口ひげ / 顎ひげ / ガーリッシュ / 可憐 / かわいい |
+| 一番の特徴 | 健康的(Healthy) / 色白(Fair skin) / 病弱(Invalidism) / ベビー・フェイス(Baby face) / 凛々しい(Gallant) / 端正(Neat) / 魅力的(Attractive) / 清潔(Cleanliness) / 独眼(One eye) / 声が高い(High voice) / 声が低い(Low voice) / 顔に傷がある(Scar on face) / 渋い(Astringent) / ダンディー(dandy) / ボーイッシュ(boyish) / 神秘的(Mysterious) / ひげ(Beard) / ガーリッシュ(Girlish) / 可憐(Pretty) / かわいい(Tiny) |
 | | ===== ここまで採用 ===== |
 | 肌の色 | DarkSkin / Brown / Olive / FairSkin / その他 |
 | 鱗の色 ​| 赤 / 黄 / 緑 / 青 / 紫 / 白 / 黒 / 金･銀 / その他 （or ワイバーン / シーサーペント / サラマンダー等 ）|
