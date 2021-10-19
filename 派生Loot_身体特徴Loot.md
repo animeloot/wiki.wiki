@@ -20,7 +20,8 @@
 | 体型(bodyShape) | 屈強(Strong) / 豊満(Plump) / 普通(Normal) / 細身(Slender) |
 | 特性の強弱(strengthOfRace) | 純粋(Pure) / ハーフ(Half) / クォーター(Quarter) / ワンエイス(One-eighth) |
 | 印象的な色(impressiveColor) | 赤(Red) / 黄(Yellow) / 緑(Green) / 青(Blue) / 紫(Purple) / 白(White) / 黒(Black) / 紫(Purple) / 金(Gold) / 銀(Silver) |
-| 一番の特徴(bestFeature) | 色白(Fair skin) / 色黒(Dark skin) / 病弱(Invalidism) / 健康的(Healthy) / ベビー・フェイス(Baby face) / 凛々しい(Gallant) / 端正(Neat) / 魅力的(Attractive) / 清潔(Cleanliness) / 独眼(One eye) / 声が高い(High voice) / 声が低い(Low voice) / 顔に傷がある(Scar on face) / 顔に入れ墨がある(Scar on tattoo) / 渋い(Astringent) / ダンディー(Dandy) / ボーイッシュ(Boyish) / 中性的(Neutral) / ガーリッシュ(Girlish) / 可憐(Pretty) / かわいい(Tiny) |
+| 顔の特徴(facialFeature) | かわいい(Tiny) / 可憐(Pretty) / 童顔(Baby face) / 魅力的(Attractive) / 凛々しい(Gallant) / 端正(Neat) / 渋い(Astringent) / ダンディー(Dandy) / 顔に傷がある(Scar on face) / 顔に入れ墨がある(Scar on tattoo) / 独眼(One eye) |
+| 外見の特徴(appearanceFeature) | 清潔(Cleanliness) / 色白(Fair skin) / 色黒(Dark skin) / 病弱(Invalidism) / 健康的(Healthy) / ボーイッシュ(Boyish) / 中性的(Neutral) / ガーリッシュ(Girlish)|
 | | ===== ここまで採用 ===== |
 | 肌の色 | DarkSkin / Brown / Olive / FairSkin / その他 |
 | 鱗の色 ​| 赤 / 黄 / 緑 / 青 / 紫 / 白 / 黒 / 金･銀 / その他 （or ワイバーン / シーサーペント / サラマンダー等 ）|
