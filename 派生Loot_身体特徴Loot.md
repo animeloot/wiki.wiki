@@ -20,7 +20,7 @@
 | 体型(bodyShape) | 屈強(Strong) / 豊満(Plump) / 普通(Normal) / 細身(Slender) |
 | 特性の強弱(strengthOfRace) | 純粋(Pure) / ハーフ(Half) / クォーター(Quarter) / ワンエイス(One-eighth) |
 | 印象的な色(impressiveColor) | 赤(Red) / 黄(Yellow) / 緑(Green) / 青(Blue) / 紫(Purple) / 白(White) / 黒(Black) / 紫(Purple) / 金(Gold) / 銀(Silver) |
-| 一番の特徴(bestFeature) | 健康的(Healthy) / 色白(Fair skin) / 病弱(Invalidism) / ベビー・フェイス(Baby face) / 凛々しい(Gallant) / 端正(Neat) / 魅力的(Attractive) / 清潔(Cleanliness) / 独眼(One eye) / 声が高い(High voice) / 声が低い(Low voice) / 顔に傷がある(Scar on face) / 渋い(Astringent) / ダンディー(dandy) / ボーイッシュ(boyish) / 神秘的(Mysterious) / ひげ(Beard) / ガーリッシュ(Girlish) / 可憐(Pretty) / かわいい(Tiny) |
+| 一番の特徴(bestFeature) | 健康的(Healthy) / 色白(Fair skin) / 病弱(Invalidism) / ベビー・フェイス(Baby face) / 凛々しい(Gallant) / 端正(Neat) / 魅力的(Attractive) / 清潔(Cleanliness) / 独眼(One eye) / 声が高い(High voice) / 声が低い(Low voice) / 顔に傷がある(Scar on face) / 渋い(Astringent) / ダンディー(Dandy) / ボーイッシュ(Boyish) / 神秘的(Mysterious) / ひげ(Beard) / ガーリッシュ(Girlish) / 可憐(Pretty) / かわいい(Tiny) |
 | | ===== ここまで採用 ===== |
 | 肌の色 | DarkSkin / Brown / Olive / FairSkin / その他 |
 | 鱗の色 ​| 赤 / 黄 / 緑 / 青 / 紫 / 白 / 黒 / 金･銀 / その他 （or ワイバーン / シーサーペント / サラマンダー等 ）|
